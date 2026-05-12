@@ -76,9 +76,9 @@
             this.panelsearch.Controls.Add(this.guna2PictureBox2);
             this.panelsearch.Controls.Add(this.guna2PictureBox1);
             this.panelsearch.Controls.Add(this.panel2);
-            this.panelsearch.Location = new System.Drawing.Point(12, 16);
+            this.panelsearch.Location = new System.Drawing.Point(25, 16);
             this.panelsearch.Name = "panelsearch";
-            this.panelsearch.Size = new System.Drawing.Size(1142, 74);
+            this.panelsearch.Size = new System.Drawing.Size(1113, 74);
             this.panelsearch.TabIndex = 1;
             // 
             // lbname
@@ -105,7 +105,7 @@
             this.gunabtnsearch.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
             this.gunabtnsearch.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gunabtnsearch.ForeColor = System.Drawing.Color.White;
-            this.gunabtnsearch.Location = new System.Drawing.Point(765, 19);
+            this.gunabtnsearch.Location = new System.Drawing.Point(736, 19);
             this.gunabtnsearch.Name = "gunabtnsearch";
             this.gunabtnsearch.Size = new System.Drawing.Size(120, 42);
             this.gunabtnsearch.TabIndex = 1;
@@ -116,7 +116,7 @@
             // 
             this.pictureBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(989, 17);
+            this.pictureBox3.Location = new System.Drawing.Point(960, 17);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(45, 13);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -129,7 +129,7 @@
             this.guna2PictureBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.guna2PictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox2.Image")));
             this.guna2PictureBox2.ImageRotate = 0F;
-            this.guna2PictureBox2.Location = new System.Drawing.Point(1040, 11);
+            this.guna2PictureBox2.Location = new System.Drawing.Point(1011, 11);
             this.guna2PictureBox2.Name = "guna2PictureBox2";
             this.guna2PictureBox2.Size = new System.Drawing.Size(48, 24);
             this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -142,7 +142,7 @@
             this.guna2PictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.guna2PictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2PictureBox1.Image")));
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1091, 9);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1062, 9);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
             this.guna2PictureBox1.Size = new System.Drawing.Size(35, 29);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -160,7 +160,7 @@
             this.panel2.Controls.Add(this.picclear);
             this.panel2.Location = new System.Drawing.Point(344, 6);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(550, 65);
+            this.panel2.Size = new System.Drawing.Size(521, 65);
             this.panel2.TabIndex = 12;
             this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
@@ -171,7 +171,7 @@
             this.txtinput.Font = new System.Drawing.Font("Segoe UI Semibold", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtinput.Location = new System.Drawing.Point(48, 11);
             this.txtinput.Name = "txtinput";
-            this.txtinput.Size = new System.Drawing.Size(332, 43);
+            this.txtinput.Size = new System.Drawing.Size(303, 43);
             this.txtinput.TabIndex = 0;
             this.txtinput.TextChanged += new System.EventHandler(this.txtinput_TextChanged);
             this.txtinput.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtinput_KeyDown);
@@ -182,7 +182,7 @@
             this.guna2CirclePictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2CirclePictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox1.Image")));
             this.guna2CirclePictureBox1.ImageRotate = 0F;
-            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(340, 13);
+            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(311, 13);
             this.guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
             this.guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox1.Size = new System.Drawing.Size(40, 39);
@@ -195,7 +195,7 @@
             this.picclear.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.picclear.BackColor = System.Drawing.Color.White;
             this.picclear.Image = ((System.Drawing.Image)(resources.GetObject("picclear.Image")));
-            this.picclear.Location = new System.Drawing.Point(340, 17);
+            this.picclear.Location = new System.Drawing.Point(311, 17);
             this.picclear.Name = "picclear";
             this.picclear.Size = new System.Drawing.Size(40, 32);
             this.picclear.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -215,12 +215,10 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.panelmain.BackColor = System.Drawing.Color.Transparent;
-            this.panelmain.Controls.Add(this.guna2CustomGradientPanel4);
-            this.panelmain.Controls.Add(this.flowlayoutmeaning);
             this.panelmain.Controls.Add(this.panel1);
-            this.panelmain.Location = new System.Drawing.Point(12, 96);
+            this.panelmain.Location = new System.Drawing.Point(25, 96);
             this.panelmain.Name = "panelmain";
-            this.panelmain.Size = new System.Drawing.Size(1142, 582);
+            this.panelmain.Size = new System.Drawing.Size(1113, 582);
             this.panelmain.TabIndex = 13;
             // 
             // guna2CustomGradientPanel4
@@ -233,7 +231,7 @@
             this.guna2CustomGradientPanel4.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
             this.guna2CustomGradientPanel4.FillColor3 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.guna2CustomGradientPanel4.ForeColor = System.Drawing.Color.Black;
-            this.guna2CustomGradientPanel4.Location = new System.Drawing.Point(680, 129);
+            this.guna2CustomGradientPanel4.Location = new System.Drawing.Point(616, 160);
             this.guna2CustomGradientPanel4.Name = "guna2CustomGradientPanel4";
             this.guna2CustomGradientPanel4.Size = new System.Drawing.Size(425, 257);
             this.guna2CustomGradientPanel4.TabIndex = 8;
@@ -267,10 +265,10 @@
             this.flowlayoutmeaning.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.flowlayoutmeaning.BackColor = System.Drawing.Color.AliceBlue;
-            this.flowlayoutmeaning.Location = new System.Drawing.Point(84, 129);
+            this.flowlayoutmeaning.BackColor = System.Drawing.Color.Transparent;
+            this.flowlayoutmeaning.Location = new System.Drawing.Point(32, 160);
             this.flowlayoutmeaning.Name = "flowlayoutmeaning";
-            this.flowlayoutmeaning.Size = new System.Drawing.Size(590, 445);
+            this.flowlayoutmeaning.Size = new System.Drawing.Size(561, 363);
             this.flowlayoutmeaning.TabIndex = 3;
             this.flowlayoutmeaning.TabStop = true;
             // 
@@ -279,13 +277,15 @@
             this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel1.BackColor = System.Drawing.Color.AliceBlue;
+            this.panel1.BackColor = System.Drawing.Color.Transparent;
+            this.panel1.Controls.Add(this.flowlayoutmeaning);
             this.panel1.Controls.Add(this.lstsuggest);
             this.panel1.Controls.Add(this.lword);
             this.panel1.Controls.Add(this.lbphonic);
-            this.panel1.Location = new System.Drawing.Point(84, 6);
+            this.panel1.Controls.Add(this.guna2CustomGradientPanel4);
+            this.panel1.Location = new System.Drawing.Point(46, 12);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(929, 117);
+            this.panel1.Size = new System.Drawing.Size(1051, 554);
             this.panel1.TabIndex = 11;
             this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
@@ -297,9 +297,9 @@
             this.lstsuggest.FormattingEnabled = true;
             this.lstsuggest.IntegralHeight = false;
             this.lstsuggest.ItemHeight = 28;
-            this.lstsuggest.Location = new System.Drawing.Point(312, -42);
+            this.lstsuggest.Location = new System.Drawing.Point(346, 4);
             this.lstsuggest.Name = "lstsuggest";
-            this.lstsuggest.Size = new System.Drawing.Size(332, 182);
+            this.lstsuggest.Size = new System.Drawing.Size(303, 150);
             this.lstsuggest.TabIndex = 2;
             this.lstsuggest.Click += new System.EventHandler(this.lstsuggest_SelectedIndexChanged);
             this.lstsuggest.SelectedIndexChanged += new System.EventHandler(this.lstsuggest_SelectedIndexChanged);
@@ -311,7 +311,7 @@
             this.lword.AutoSize = true;
             this.lword.Font = new System.Drawing.Font("Arial", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lword.ForeColor = System.Drawing.Color.Navy;
-            this.lword.Location = new System.Drawing.Point(20, 4);
+            this.lword.Location = new System.Drawing.Point(23, 30);
             this.lword.Name = "lword";
             this.lword.Size = new System.Drawing.Size(183, 70);
             this.lword.TabIndex = 11;
@@ -324,7 +324,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lbphonic.AutoSize = true;
             this.lbphonic.Font = new System.Drawing.Font("Arial Narrow", 19.8F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbphonic.Location = new System.Drawing.Point(32, 73);
+            this.lbphonic.Location = new System.Drawing.Point(35, 99);
             this.lbphonic.Name = "lbphonic";
             this.lbphonic.Size = new System.Drawing.Size(97, 40);
             this.lbphonic.TabIndex = 10;
@@ -351,7 +351,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.AliceBlue;
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1166, 690);
             this.Controls.Add(this.panelmain);
             this.Controls.Add(this.panelsearch);

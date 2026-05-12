@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\dictjson.txt
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\TuDienTiangAnhViet.exe.config
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\TuDienTiangAnhViet.exe
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\TuDienTiangAnhViet.pdb
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.Form1.resources
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.Properties.Resources.resources
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTi.12868E48.Up2Date
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.exe
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.pdb
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienTiangAnhViet\obj\Debug\TuDienTiangAnhViet.exe.config

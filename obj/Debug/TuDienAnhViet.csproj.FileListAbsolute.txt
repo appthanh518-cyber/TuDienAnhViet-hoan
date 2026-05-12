@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\dictjson.txt
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\TuDienTiangAnhViet.exe.config
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\TuDienTiangAnhViet.exe
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\TuDienTiangAnhViet.pdb
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienAnhViet.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienTiangAnhViet.exe.config
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienTiangAnhViet.Form1.resources
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienTiangAnhViet.Properties.Resources.resources
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienAnhViet.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienAnhViet.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienAn.F2ACF768.Up2Date
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienTiangAnhViet.exe
+C:\Users\Admin\Desktop\TuDienTiengAnhViet-master\TuDienTiengAnhViet-master\TuDienAnhViet\obj\Debug\TuDienTiangAnhViet.pdb
